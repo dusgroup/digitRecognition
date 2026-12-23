@@ -1,0 +1,12 @@
+PS D:\deepseek\num1to6dataset> git checkout -b 2023110845
+Switched to a new branch '2023110845'
+PS D:\deepseek\num1to6dataset> git add data.yaml data_test.yaml labels/test/*.txt labels/train/*.txt labels/val/*.txt images/train images/val
+PS D:\deepseek\num1to6dataset> git commit -m "2023110845, 测试集标签清洗与验证集划分"
+[2023110845 d5e6e0e] 2023110845, 测试集标签清洗与验证集划分
+ 641 files changed, 256 insertions(+), 355 deletions(-)
+PS D:\deepseek\num1to6dataset> git log --oneline --decorate -2
+d5e6e0e (HEAD -> 2023110845) 2023110845, 测试集标签清洗与验证集划分
+13a6310 (origin/main, origin/HEAD, main) Merge pull request #64 from dusgroup/revert-52-2022110922
+PS D:\deepseek\num1to6dataset> git branch
+* 2023110845
+  main

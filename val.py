@@ -14,8 +14,8 @@ def get_weight_size(path):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Validate a trained YOLOv5 model')
-    parser.add_argument('--weights', default='runs/train/YOLOv5/weights/best.pt')
-    parser.add_argument('--data', default='../num1to6dataset/data.yaml')
+    parser.add_argument('--weights', default='runs/train/YOLOv5/improved/weights/best.pt')
+    parser.add_argument('--data', default='../num1to6dataset/data_test.yaml')
     parser.add_argument('--split', default='test')
     parser.add_argument('--imgsz', type=int, default=640)
     parser.add_argument('--batch', type=int, default=4)

@@ -6,7 +6,7 @@ from ultralytics import YOLO
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Run inference / detection')
-    parser.add_argument('--weights', default='runs/train/YOLOv5/weights/best.pt')
+    parser.add_argument('--weights', default='runs/train/YOLOv5/improved/weights/best.pt')
     parser.add_argument('--source', default='../num1to6dataset/images/test')
     parser.add_argument('--imgsz', type=int, default=640)
     parser.add_argument('--conf', type=float, default=0.25)
