@@ -1,0 +1,21 @@
+# 测试环境：Windows 11 + Python 3.12.14 + CUDA 12.1
+# PyTorch 建议按显卡实际情况从 https://download.pytorch.org/whl/cu121 安装：
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+numpy==2.3.5
+opencv-python==5.1.0.95
+pillow==12.3.0
+PyYAML==6.0.5
+matplotlib==3.11.2
+scipy==1.18.1
+requests==2.34.2
+psutil==7.2.2
+polars==2.2.0
+ultralytics-thop==2.2.6
+prettytable==3.19.0
+pandas==3.0.1
+
+# 数据标注工具（仅标注阶段需要）
+# labelImg==1.8.6
+# PyQt5==5.15.12
