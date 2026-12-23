@@ -13,7 +13,7 @@
 - 本次工作流程：检查并修正标注 → 划分验证集 → 训练基线模型 → 在独立测试集上验证、统计类别与定位误差 → 调整数据增强策略训练改进模型 → 对比分析。
 - 上游仓库：<https://github.com/dusgroup/digitRecognition>、<https://github.com/dusgroup/num1to6dataset>。
 
-> 说明：本机未配置可用的 GitHub 登录凭据，已完成的“Fork/Clone、分支、提交”等本地 Git 操作见第 4 节；远程 `git push`、Pull Request 与个人仓库链接需要在本人登录 GitHub 后按第 4 节命令补做。报告中的个人仓库地址为提交前需要替换的占位链接。
+> 说明：本机未配置可用的 GitHub 登录凭据，已完成的克隆、分支、提交等本地 Git 操作见第 4 节；GitHub 上的 Fork、远程 `git push`、Pull Request 与个人仓库链接需要在本人登录 GitHub 后按第 4 节命令补做。报告中的个人仓库地址为提交前需要替换的占位链接。
 
 ## 2. 环境配置
 
