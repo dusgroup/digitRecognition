@@ -138,6 +138,10 @@ git log --oneline --decorate -3
 
 ![digitRecognition Git 操作](report-pics/git_code.png)
 
+主分支同步操作的执行结果（在分支提交之后切回 `main` 并执行 `git pull`）：
+
+![git pull 执行结果](report-pics/git_pull.png)
+
 ### 4.2 与 GitHub 远程仓库的对应关系
 
 本作业要求的 GitHub 操作为：
