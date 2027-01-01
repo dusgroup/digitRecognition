@@ -1,13 +1,23 @@
-PS D:\deepseek\digitRecognition> git branch
-* 2023110845
-  main
+PS D:\deepseek\digitRecognition> git status
+On branch 2023110845
+Your branch is up to date with 'origin/2023110845'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   report-tools/captures/git_code.txt
+	modified:   report-tools/captures/git_dataset.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS D:\deepseek\digitRecognition> git branch -vv
+* 2023110845 0ceae96 [origin/2023110845] 2023110845, 更新 GitHub Fork、分支与 PR 链接
+  main       2efb008 [origin/main] fix: add detect output check in autograde.yml
 PS D:\deepseek\digitRecognition> git remote -v
-origin  https://github.com/dusgroup/digitRecognition (fetch)
-origin  https://github.com/dusgroup/digitRecognition (push)
-PS D:\deepseek\digitRecognition> git log --oneline --decorate -3
-7f9680a (HEAD -> 2023110845) 2023110845, 完成训练评估与报告
-ac4f25f 2023110845, 适配数据集路径并补充训练参数与依赖说明
-2efb008 (origin/main, origin/HEAD, main) fix: add detect output check in autograde.yml
-PS D:\deepseek\digitRecognition> git show --shortstat --oneline HEAD
+origin	https://github.com/ssshy1/digitRecognition.git (fetch)
+origin	https://github.com/ssshy1/digitRecognition.git (push)
+PS D:\deepseek\digitRecognition> git log --oneline --decorate -5
+0ceae96 (HEAD -> 2023110845, origin/2023110845) 2023110845, 更新 GitHub Fork、分支与 PR 链接
+7759a13 2023110845, 修正报告说明
+793290d 2023110845, 补充 git pull 执行记录
+2124789 2023110845, 补充 Git 操作截图
 7f9680a 2023110845, 完成训练评估与报告
- 749 files changed, 11755 insertions(+), 68 deletions(-)
