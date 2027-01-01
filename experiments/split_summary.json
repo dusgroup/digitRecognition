@@ -1,0 +1,18 @@
+{
+  "dataset": "num1to6dataset",
+  "excluded_exact_test_duplicates_from_train": 591,
+  "test_images": 591,
+  "train_images": 3136,
+  "val_images": 424,
+  "real_capture_groups": 1535,
+  "val_groups": 200,
+  "split_rule": "Remove every training image whose SHA-256 equals any test image; keep synthetic huoxiang* only in train; group real photos by capture timestamp prefix (photo_date_time) and assign a group to val iff first 8 SHA-256 hex digits mod 100 < 15.",
+  "train_composition": {
+    "other": 1,
+    "synthetic": 572,
+    "real_photo": 2563
+  },
+  "val_composition": {
+    "real_photo": 424
+  }
+}

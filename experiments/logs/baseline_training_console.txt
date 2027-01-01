@@ -1,0 +1,124 @@
+# Sanitized console record (ANSI escapes removed; per-batch progress bars omitted).
+# Source: raw redirected stdout/stderr of the actual run.
+
+WARNING no model scale passed. Assuming scale='n'.
+New https://pypi.org/project/ultralytics/8.4.271 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.3.202  Python-3.12.14 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4070 Laptop GPU, 8188MiB)
+engine\trainer: agnostic_nms=False, amp=True, augment=False, auto_augment=randaugment, batch=32, bgr=0.0, box=7.5, cache=False, cfg=None, classes=None, close_mosaic=0, cls=0.5, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=C:\Users\czll\Documents\deepseek-harness\default-workspace\work\experiments\data_clean.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=30, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, half=False, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, int8=False, iou=0.7, keras=False, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=ultralytics/cfg/models/v5/yolov5.yaml, momentum=0.937, mosaic=1.0, multi_scale=False, name=baseline_scratch, nbs=64, nms=False, opset=None, optimize=False, optimizer=SGD, overlap_mask=True, patience=1000, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=runs/train, rect=False, resume=False, retina_masks=False, save=True, save_conf=False, save_crop=False, save_dir=C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=test, stream_buffer=False, task=detect, time=None, tracker=botsort.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+WARNING no model scale passed. Assuming scale='n'.
+                   from  n    params  module                                       arguments
+  0                  -1  1      1760  ultralytics.nn.modules.conv.Conv             [3, 16, 6, 2, 2]
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]
+  2                  -1  1      4800  ultralytics.nn.modules.block.C3              [32, 32, 1]
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]
+  4                  -1  2     29184  ultralytics.nn.modules.block.C3              [64, 64, 2]
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]
+  6                  -1  3    156928  ultralytics.nn.modules.block.C3              [128, 128, 3]
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]
+  8                  -1  1    296448  ultralytics.nn.modules.block.C3              [256, 256, 1]
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]
+ 10                  -1  1     33024  ultralytics.nn.modules.conv.Conv             [256, 128, 1, 1]
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 13                  -1  1     90880  ultralytics.nn.modules.block.C3              [256, 128, 1, False]
+ 14                  -1  1      8320  ultralytics.nn.modules.conv.Conv             [128, 64, 1, 1]
+ 15                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 16             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 17                  -1  1     22912  ultralytics.nn.modules.block.C3              [128, 64, 1, False]
+ 18                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]
+ 19            [-1, 14]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 20                  -1  1     74496  ultralytics.nn.modules.block.C3              [128, 128, 1, False]
+ 21                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]
+ 22            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 23                  -1  1    296448  ultralytics.nn.modules.block.C3              [256, 256, 1, False]
+ 24        [17, 20, 23]  1    752482  ultralytics.nn.modules.head.Detect           [6, [64, 128, 256]]
+YOLOv5 summary: 153 layers, 2,509,634 parameters, 2,509,618 gradients, 7.2 GFLOPs
+Freezing layer 'model.24.dfl.conv.weight'
+AMP: running Automatic Mixed Precision (AMP) checks...
+WARNING AMP: checks encountered an error: BaseModel.predict() got an unexpected keyword argument 'imgsz'. Proceeding with AMP enabled.
+train: Fast image access  (ping: 0.00.0 ms, read: 386.875.2 MB/s, size: 90.6 KB)
+train: New cache created: C:\Users\czll\Documents\deepseek-harness\default-workspace\work\num1to6dataset\labels\train.cache
+test: Fast image access  (ping: 0.00.0 ms, read: 434.851.1 MB/s, size: 91.0 KB)
+test: New cache created: C:\Users\czll\Documents\deepseek-harness\default-workspace\work\num1to6dataset\labels\train.cache
+Plotting labels to C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch\labels.jpg...
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 69 weight(decay=0.0), 76 weight(decay=0.0005), 75 bias(decay=0.0)
+Image sizes 640 train, 640 test
+Using 0 dataloader workers
+Logging results to C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch
+Starting training for 30 epochs...
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544          0          0          0          0
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.633       0.41      0.541      0.242
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544       0.66      0.617      0.726      0.291
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.869      0.893      0.939      0.422
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.788      0.819      0.887      0.399
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.952      0.951      0.977      0.481
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.982      0.983      0.986      0.501
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.975      0.978       0.98      0.509
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.983      0.982      0.985       0.51
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.983      0.985      0.985       0.51
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.988      0.989      0.987      0.524
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.981      0.982      0.985      0.542
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.981      0.982      0.984      0.532
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.985      0.986      0.987      0.553
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.984      0.984      0.988      0.555
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.986      0.985      0.991      0.556
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.988      0.989      0.989      0.546
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.987      0.988      0.987      0.539
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.976      0.974       0.98       0.53
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544       0.99       0.99      0.991      0.561
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.983      0.985      0.987       0.56
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.988       0.99      0.991      0.561
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544       0.99       0.99      0.992       0.56
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.982      0.984      0.991      0.569
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544       0.99      0.995      0.993      0.563
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544       0.99      0.991      0.993      0.573
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.991      0.994      0.993      0.573
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.992      0.995      0.993      0.577
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.994      0.996      0.994      0.571
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        424       2544      0.991      0.996      0.994       0.58
+30 epochs completed in 0.394 hours.
+Optimizer stripped from C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch\weights\last.pt, 5.3MB
+Optimizer stripped from C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch\weights\best.pt, 5.3MB
+Validating C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch\weights\best.pt...
+Ultralytics 8.3.202  Python-3.12.14 torch-2.6.0+cu124 CUDA:0 (NVIDIA GeForce RTX 4070 Laptop GPU, 8188MiB)
+YOLOv5 summary (fused): 84 layers, 2,504,114 parameters, 0 gradients, 7.1 GFLOPs
+                   all        424       2544      0.991      0.996      0.994       0.58
+             huoxiang1        424        424      0.993      0.992      0.994      0.535
+             huoxiang2        424        425      0.994      0.995      0.995      0.575
+             huoxiang3        422        422       0.99      0.998      0.991       0.59
+             huoxiang4        424        425       0.99      0.995      0.993       0.59
+             huoxiang5        424        424      0.988      0.995      0.995      0.588
+             huoxiang6        424        424      0.989      0.998      0.995      0.602
+Speed: 0.1ms preprocess, 1.1ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch
+EXPERIMENT_COMPLETE name=baseline_scratch save_dir=C:\Users\czll\Documents\deepseek-harness\default-workspace\work\digitRecognition\runs\train\baseline_scratch
