@@ -2,7 +2,7 @@
 
 - 学号：2023110845
 - 姓名：杨腾
-- 日期：2026年12月23日
+- 日期：2027年1月1日
 - 课程/项目：数字 1–6 目标检测
 
 ## 1. 项目简介
@@ -13,7 +13,7 @@
 - 本次工作流程：检查并修正标注 → 划分验证集 → 训练基线模型 → 在独立测试集上验证、统计类别与定位误差 → 调整数据增强策略训练改进模型 → 对比分析。
 - 上游仓库：<https://github.com/dusgroup/digitRecognition>、<https://github.com/dusgroup/num1to6dataset>。
 
-> 说明：本机未配置可用的 GitHub 登录凭据，已完成的克隆、分支、提交等本地 Git 操作见第 4 节；GitHub 上的 Fork、远程 `git push`、Pull Request 与个人仓库链接需要在本人登录 GitHub 后按第 4 节命令补做。报告中的个人仓库地址为提交前需要替换的占位链接。
+> 说明：两个仓库已克隆到本地，并已创建个人 Fork（ssshy1）；分支 `2023110845` 已推送到个人仓库，Pull Request 已创建。个人仓库、分支与 PR 地址见第 4 节。
 
 ## 2. 环境配置
 
@@ -161,11 +161,19 @@ git branch -D 2023110845
 git pull
 ```
 
-本机已经实际完成 clone、分支创建、切换、`git add`、`git commit`、`git log`、`git branch` 等本地操作，截图见上。由于该执行环境没有配置 GitHub 登录凭据，`git push origin 2023110845`、GitHub 页面上的 Pull Request 以及合并后的 `git pull` 尚未执行，因此本报告无法提供远程推送成功的截图；提交前需要本人登录 GitHub 后执行上述命令并替换下面的占位链接。
+本机已经实际完成 clone、分支创建、切换、`git add`、`git commit`、`git log`、`git branch`、`git pull` 等本地操作，并完成向个人 Fork 的 `git push` 和 Pull Request，截图见上。`git pull` 的结果显示本地 `main` 已与 `origin/main` 同步。远程仓库与 PR 地址如下：
 
-- 个人 Fork 链接（待替换 `<GitHub用户名>`）：
-  - `https://github.com/<GitHub用户名>/digitRecognition`
-  - `https://github.com/<GitHub用户名>/num1to6dataset`
+- 个人 Fork 链接：
+  - digitRecognition：<https://github.com/ssshy1/digitRecognition>
+  - num1to6dataset：<https://github.com/ssshy1/num1to6dataset>
+- 推送分支：`2023110845`（两个仓库均已推送）
+- Pull Request：
+  - digitRecognition：<https://github.com/dusgroup/digitRecognition/pull/3>
+  - num1to6dataset：<https://github.com/dusgroup/num1to6dataset/pull/70>
+
+![digitRecognition Pull Request](report-pics/github_pr_digit.png)
+
+![num1to6dataset Pull Request](report-pics/github_pr_dataset.png)
 
 ### 4.3 关键命令作用说明
 
@@ -436,7 +444,9 @@ python train.py --epochs 40 --imgsz 640 --batch 32 --workers 8 \
 
 ---
 
-**附：提交前需要补做的事项**
+**附：GitHub 提交记录**
 
-- 在 GitHub 登录状态下执行 `git push origin 2023110845`（两个仓库），在页面发起 Pull Request；合并后执行 `git checkout main && git branch -D 2023110845 && git pull`，并补上两个个人 Fork 链接。
-- 若需要真正的泛化性能，建议先处理第 3.4 节发现的数据重复问题，再重新训练和报告。
+- 个人 Fork：<https://github.com/ssshy1/digitRecognition>、<https://github.com/ssshy1/num1to6dataset>
+- 远程分支：两个仓库的 `2023110845` 分支
+- Pull Request：<https://github.com/dusgroup/digitRecognition/pull/3>、<https://github.com/dusgroup/num1to6dataset/pull/70>
+- 若需要真正的泛化性能，建议先处理第 3.4 节发现的数据重复问题，再重新划分数据集、训练和报告。
