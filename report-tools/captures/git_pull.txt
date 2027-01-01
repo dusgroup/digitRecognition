@@ -1,0 +1,14 @@
+PS D:\deepseek\num1to6dataset> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS D:\deepseek\num1to6dataset> git pull
+Already up to date.
+PS D:\deepseek\num1to6dataset> git checkout 2023110845
+Switched to branch '2023110845'
+PS D:\deepseek\digitRecognition> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS D:\deepseek\digitRecognition> git pull
+Already up to date.
+PS D:\deepseek\digitRecognition> git checkout 2023110845
+Switched to branch '2023110845'

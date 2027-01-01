@@ -1,5 +1,6 @@
 import warnings
 warnings.filterwarnings('ignore')
+import argparse
 import os
 import numpy as np
 from prettytable import PrettyTable
@@ -12,17 +13,30 @@ def get_weight_size(path):
     return f'{stats.st_size / 1024 / 1024:.1f}'
 
 if __name__ == '__main__':
-    model_path = 'runs/train/yolov5s/weights/best.pt'
+    parser = argparse.ArgumentParser(description='Validate a trained YOLOv5 model')
+    parser.add_argument('--weights', default='runs/train/YOLOv5/improved/weights/best.pt')
+    parser.add_argument('--data', default='../num1to6dataset/data_test.yaml')
+    parser.add_argument('--split', default='test')
+    parser.add_argument('--imgsz', type=int, default=640)
+    parser.add_argument('--batch', type=int, default=4)
+    parser.add_argument('--project', default='runs/test')
+    parser.add_argument('--name', default='yolov5s')
+    parser.add_argument('--device', default='0')
+    parser.add_argument('--save_json', action='store_true')
+    args = parser.parse_args()
+
+    model_path = args.weights
     model = YOLO(model_path) # 选择训练好的权重路径
-    result = model.val(data='../num1to6dataset/data.yaml',
-                        split='test', # split可以选择train、test、test 根据自己的数据集情况来选择.
-                        imgsz=640,
-                        batch=4,
+    result = model.val(data=args.data,
+                        split=args.split, # split可以选择train、val、test 根据自己的数据集情况来选择.
+                        imgsz=args.imgsz,
+                        batch=args.batch,
+                        device=args.device,
                         # iou=0.7,
                         # rect=False,
-                        # save_json=True, # if you need to cal coco metrice
-                        project='runs/test',
-                        name='yolov5s',
+                        save_json=args.save_json, # if you need to cal coco metrice
+                        project=args.project,
+                        name=args.name,
                         )
     
     if model.task == 'detect': # 仅目标检测任务适用
